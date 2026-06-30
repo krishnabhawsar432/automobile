@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto mobile</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+    <header>
+
+        <!-- dasktop navbar -->
+
+        <nav id="dasktop navbar" class=" fixed top-0 z-10 w-full bg-black hidden md:flex items-center justify-between ">
+
+            <!-- car-logo -->
+
+            <img class="h-15 " src="./assets/autocar.png" alt="">
+
+
+            <ul class="text-white uppercase flex items-center space-x-8 text-sm font-semibold ">
+                <li>
+                    <a class="hover:border-b border-b-white  hover:text-red-400" href="#">Home</a>
+                </li>
+
+                <li>
+                    <a class="hover:border-b border-b-white  hover:text-red-400" href="#">about us</a>
+                </li>
+
+                <li>
+                    <a class="hover:border-b border-b-white  hover:text-red-400" href="#">cars</a>
+                </li>
+
+                <li>
+                    <a class="hover:border-b border-b-white  hover:text-red-400" href="#">services</a>
+                </li>
+
+                <li>
+                    <a class="hover:border-b border-b-white  hover:text-red-400" href="#">offers</a>
+                </li>
+
+                <li>
+                    <a class="hover:border-b border-b-white  hover:text-red-400" href="#">gallery</a>
+                </li>
+
+                <li>
+                    <a class="hover:border-b border-b-white  hover:text-red-400" href="#">contact</a>
+                </li>
+
+            </ul>
+
+
+            <ul>
+                <li>
+                    <button
+                        class="bg-red-600 text-white py-1.5 px-5 font-semibold mr-30 hover:bg-red-700 uppercase rounded-md cursor-pointer ">book
+                        a
+                        test drive</button>
+                </li>
+            </ul>
+        </nav>
+
+
+        <!-- mobile-navbar -->
+
+        <nav id="dasktop navbar" class=" fixed top-0 z-10 w-full bg-black  md:hidden  flex items-center justify-between ">
+
+            <!-- car-logo -->
+
+            <img class="h-15 " src="./assets/autocar.png" alt="">
+
+            <ul class="flex items-center space-x-4">
+
+                <li class="mr-7">
+                    <svg class="text-white cursor-pointer" xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        fill="none" viewBox="0 0 24 24">
+                        <path fill="currentColor" fill-rule="evenodd" d="M20 16H4v-1h16zM20 9H4V8h16z"
+                            clip-rule="evenodd"></path>
+                    </svg>
+                </li>
+
+            </ul>
+    </header>
+
+
+    <!-- hero-section -->
+
+    <section class="">
+        <div
+            class="  h-screen  bg-[url('/assets/car2.png')] bg-cover bg-center text-white p-8 flex flex-col justify-center pl-10 md:pl-15  ">
+
+            <h1 class="text-red-500 font-semibold ">PREMIUM LUXURY SHOWROOM</h1>
+            <h1 class=" text-4xl md:text-5xl font-bold mt-4 mb-1"> <span class="text-red-500">DRIVE</span> THE FUTURE
+            </h1>
+            <h1 class=" text-4xl md:text-5xl font-bold mb-3 ">OWN THE LEGEND</h1>
+            <p class="font-semibold ">Experience unmatched performance,luxury, and innovation with our <br> exclusive
+                collection of premium sports cars.</p>
+
+            <ul class="flex items-center justify-space space-x-8 font-semibold  md:text-xl mt-5">
+                <li>
+                    <a class="text-red-500" href="#"><i class="fa-solid fa-check"></i></a>
+                    <a href="#">150+ Premium Cars</a>
+                </li>
+
+                <li>
+                    <a class="text-red-500" href="#"><i class="fa-solid fa-check"></i></a>
+                    <a href="#">Easy EMI Options</a>
+                </li>
+
+                <li>
+                    <a class="text-red-500" href="#"><i class="fa-solid fa-check"></i></a>
+                    <a href="#">24/7 Support</a>
+                </li>
+            </ul>
+
+            <ul>
+                <li class="space-x-4">
+                    <button
+                        class="uppercase py-2 mb-5 rounded-md mt-5 px-4 bg-red-500 font-semibold hover:bg-red-600 cursor-pointer ">
+                        <i class="fa-solid fa-arrow-right-long "></i> Explore cars</button>
+                    <button
+                        class=" font-semibold py-2 rounded border border-white px-3 hover:bg-red-600 hover:border-none cursor-pointer">
+                        <i class="fa-regular fa-calendar-days"></i> BOOK A TEST DRIVE</button>
+                </li>
+            </ul>
+
+
+
+
+        </div>
+    </section>
+
+
+
+    <!-- pouplar car dasktop -->
+
+
+    <section class="bg-[#05070D] pt-10 pb-10">
+
+        <div class="text-white">
+            <ul class=" hidden md:flex items-center justify-between  rounded-xl bg-[#05070D] py-3 px-15">
+                <li data-aos="fade-up" class="">
+                    <h1 class="text-3xl">💎</h1>
+                    <h1 class="text-red-300"> PREMIUM QUALITY</h1>
+                    <p class="text-sm">Only certified luxury vehicles <br>with complete quality inspection.</p>
+                </li>
+
+                <li data-aos="fade-right" class="">
+                    <h1 class="text-3xl">💳</h1>
+                    <h1 class="text-red-300">Easy Finance</h1>
+                    <p class="text-sm">Flexible EMI plans with instant <br> approval and low interest rates.</p>
+                </li>
+
+                <li data-aos="fade-up" class="">
+                    <h1 class="text-3xl">🛡️ </h1>
+                    <h1 class="text-red-300 ">Trusted Dealers</h1>
+                    <p class="text-sm">100% transparent pricing <br>and verified ownership.</p>
+                </li>
+
+                <li data-aos="fade-right" class="">
+                    <h1 class="text-3xl"> 🎧 </h1>
+                    <h1 class="text-red-300">24/7 Support</h1>
+                    <p class="text-sm">Professional customer support <br> whenever you need assistance</p>
+                </li>
+
+            </ul>
+
+        </div>
+
+
+        <!-- mobile-place -->
+
+
+
+        <div class=" md:hidden  flex  grid grid-cols-2 gap-4 text-white ml-10 pt-10 pb-10">
+            <div data-aos="fade-up-left">
+                <h1 class="text-3xl">💎</h1>
+                <h1 class="text-red-300"> PREMIUM QUALITY</h1>
+                <p class="text-sm">Only certified luxury vehicles <br>with complete quality inspection.</p>
+            </div>
+
+            <div data-aos="fade-down-right">
+                <h1 class="text-3xl">💳</h1>
+                <h1 class="text-red-300">Easy Finance</h1>
+                <p class="text-sm">Flexible EMI plans with instant <br> approval and low interest rates.</p>
+            </div>
+
+
+            <div data-aos="fade-up-left">
+                <h1 class="text-3xl">🛡️ </h1>
+                <h1 class="text-red-300 ">Trusted Dealers</h1>
+                <p class="text-sm">100% transparent pricing <br>and verified ownership.</p>
+            </div>
+
+            <div data-aos="fade-down-right">
+                <h1 class="text-3xl"> 🎧 </h1>
+                <h1 class="text-red-300">24/7 Support</h1>
+                <p class="text-sm">Professional customer support <br> whenever you need assistance</p>
+            </div>
+        </div>
+
+
+        <div class="text-white text-center  pt-5 md:pt-10 pb-10 font-bold text-2xl">
+            <a class="text-red-500 border-b border-b-red-500 text-3xl md:text-4xl">POPULAR COLLECTION</a>
+        </div>
+
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 px-2 md:px-10">
+
+            <div data-aos="fade-up" class="text-white bg-[#0B1120] rounded-md p-8  ">
+                <img src="./assets/1.png" alt="">
+
+                <h1 class="text-xl font-bold my-2">BMW M4 Competition</h1>
+
+                <h1 class="font-semibold mb-3">Starting From - <span class="text-red-500"> ₹1.53 Cr</h1></span>
+
+                <button class="bg-red-500 cursor-pointer py-2 px-4 rounded-md mt-1 ">View Deatails</button>
+
+
+            </div>
+
+            <div data-aos="fade-down" class="text-white bg-[#0B1120] rounded-md p-8  ">
+                <img src="./assets/3.png" alt="">
+
+                <h1 class="text-xl font-bold mt-2 mb-2">Mercedes C-Class AMG</h1>
+
+                <h1 class="font-semibold mb-3">Starting From - <span class="text-red-500"> ₹85 Lakh </h1></span>
+
+                <button class="bg-red-500 cursor-pointer py-2 px-4 rounded-md mt-1 ">View Deatails</button>
+
+
+            </div>
+
+            <div data-aos="fade-up" class="text-white bg-[#0B1120] rounded-md p-8  ">
+                <img src="./assets/4.png" alt="">
+
+                <h1 class="text-xl font-bold my-2">Audi RS5 Sportback</h1>
+
+                <h1 class="font-semibold mb-3"> Starting From - <span class="text-red-500"> ₹1.13 Cr</h1></span>
+
+                <button class="bg-red-500 cursor-pointer py-2 px-4 rounded-md mt-1 ">View Deatails</button>
+
+            </div>
+
+            <div data-aos="fade-down" class="text-white bg-[#0B1120] rounded-md p-8  ">
+                <img src="./assets/5.png" alt="">
+
+                <h1 class="text-xl font-bold my-2">Porsche 911 GT3</h1>
+
+                <h1 class="font-semibold mb-3"> Starting From -<span class="text-red-500"> ₹2.75 Cr</h1></span>
+
+                <button class="bg-red-500 cursor-pointer py-2 px-4 rounded-md mt-1 ">View Deatails</button>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- all brands -->
+
+
+    <section class=" md:flex hidden h-screen bg-[url('/assets/logo.png')] bg-cover bg-center  md:pt-200 ">
+
+    </section>
+
+    <section class=" md:hidden flex h-screen bg-[url('/assets/logo2.png')] bg-cover bg-center pt-200 ">
+
+    </section>
+
+
+
+    <!-- your service -->
+
+
+    <section class="bg-[#05070D] text-white pt-10 pb-5">
+        <div class="text-center">
+            <a class="text-4xl text-red-500 font-bold border-b border-b-red-500 ">OUR SERVICES</a>
+        </div>
+
+        <div class="grid  grid-cols-2 md:grid-cols-5 gap-2 mt-10 md:px-10 px-2  ">
+            <div data-aos="fade-up" class="flex items-center justify-center flex-col bg-[#0B1120] py-10 rounded-md">
+                <h1 class="text-red-500  text-4xl "><i class="fa-solid fa-gamepad"></i></h1>
+                <h1 class="text-xl uppercase font-semibold mt-6 mb-3 text-white">test drive</h1>
+                <p>Premium vehicle collection.</p>
+            </div>
+
+            <div data-aos="fade-down" class="flex items-center justify-center flex-col bg-[#0B1120] py-10 rounded-md">
+                <h1 class="text-red-500  text-4xl "><i class="fa-solid fa-hand-holding-dollar"></i></h1>
+                <h1 class="text-xl uppercase font-semibold mt-6 mb-3 text-white">Car Finance</h1>
+                <p>Easy EMI & financing.</p>
+            </div>
+
+            <div data-aos="fade-up" class="flex items-center justify-center flex-col bg-[#0B1120] py-10 rounded-md">
+                <h1 class="text-red-500  text-4xl "><i class="fa-solid fa-car-burst"></i></h1>
+                <h1 class="text-xl uppercase font-semibold mt-6 mb-3 text-white">Insurance</h1>
+                <p>Complete insurance assistance.</p>
+            </div>
+
+            <div data-aos="fade-down" class="flex items-center justify-center flex-col bg-[#0B1120] py-10 rounded-md">
+                <h1 class="text-red-500  text-4xl "><i class="fa-solid fa-code-compare"></i></h1>
+                <h1 class="text-xl uppercase font-semibold mt-6 mb-3 text-white">Car Exchange</h1>
+                <p>Upgrade your existing vehicle.</p>
+                <p>Maintenance</p>
+            </div>
+
+            <div data-aos="fade-up" class="flex items-center justify-center flex-col bg-[#0B1120] py-10 rounded-md">
+                <h1 class="text-red-500  text-4xl "><i class="fa-solid fa-tty"></i></h1>
+                <h1 class="text-xl uppercase font-semibold mt-6 mb-3 text-white">servicing.</h1>
+                <p>Road Assistance</p>
+                <p>24×7 emergency support.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- off image -->
+
+    <section class="bg-[#05070D]">
+        <div class="bg-[#05070D]">
+            <img class="bg-[#05070D]" src="./assets/off.png" alt="">
+        </div>
+    </section>
+
+
+    <!-- Clients dasktop -->
+
+
+    <section class="bg-[#05070D] pt-10 pb-10 hidden flex-col md:flex  ">
+
+        <div class="text-center pb-10">
+            <a class=" uppercase text-4xl font-bold text-red-500 border-b border-b-red-500 ">What Our Clients Say</a>
+        </div>
+
+        <div class="  grid grid-cols-3 gap-3 text-white pt-10 relative px-20 pb-25  space-x-80 ">
+
+
+            <div class=" ">
+                <img class="rounded-full" aria-hidden="true" class="fig-n9qayz" width="48" height="48" loading="lazy"
+                    alt="headshot of Francisco"
+                    srcset="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.5 24w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.75 36w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format 48w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=1.5 72w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=2 96w"
+                    src="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;h=48&amp;q=75&amp;fit=max&amp;auto=format">
+                <div class="absolute left-37 top-8 ">
+                    <h1 class="mb-1 text-red-300">Rahul Sharma</h1>
+                    <h1 class="text-yellow-500 mb-1">★★★★★</h1>
+                    <p>The entire buying experience was <br> smooth and professional. Highly <br> recommended.</p>
+                </div>
+            </div>
+
+
+            <div class="">
+
+                <img class="rounded-full" aria-hidden="true" class="fig-n9qayz" width="48" height="48" loading="lazy"
+                    alt="headshot of Francisco"
+                    srcset="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.5 24w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.75 36w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format 48w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=1.5 72w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=2 96w"
+                    src="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;h=48&amp;q=75&amp;fit=max&amp;auto=format">
+                <div class="absolute left-137 top-8 ">
+                    <h1 class="mb-1 text-red-300">Aman Singh</h1>
+                    <h1 class="text-yellow-500 mb-1">★★★★★</h1>
+                    <p>Outstanding collection and premium <br> after-sales support.</p>
+                </div>
+            </div>
+
+            <div class="">
+                <img class="rounded-full" aria-hidden="true" class="fig-n9qayz" width="48" height="48" loading="lazy"
+                    alt="headshot of Francisco"
+                    srcset="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.5 24w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.75 36w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format 48w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=1.5 72w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=2 96w"
+                    src="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;h=48&amp;q=75&amp;fit=max&amp;auto=format">
+                <div class="absolute left-237 top-8 ">
+                    <h1 class="mb-1 text-red-300">Ajay Verma</h1>
+                    <h1 class="text-yellow-500 mb-1">★★★★★</h1>
+                    <p>Best luxury showroom with <br> transparent pricing and excellent <br> customer service</p>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Clients mobile -->
+
+    <section class=" bg-[#05070D] pt-10 pb-10  md:hidden">
+
+        <div class="text-center pb-10">
+            <a class=" uppercase text-3xl md:text-4xl font-bold text-red-500 border-b border-b-red-500 ">What Our Clients Say</a>
+        </div>
+
+        <div
+            class="grid grid-cols-1 md:grid-cols-3 gap-3 text-white pt-10 relative px-20  space-x-4  pb-25 space-y-40 pr-10 ">
+
+
+            <div class=" ">
+                <img class="rounded-full " aria-hidden="true" class="fig-n9qayz" width="48" height="48" loading="lazy"
+                    alt="headshot of Francisco"
+                    srcset="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.5 24w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.75 36w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format 48w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=1.5 72w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=2 96w"
+                    src="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;h=48&amp;q=75&amp;fit=max&amp;auto=format">
+                <div class="absolute left-37 top-8 ">
+                    <h1 class="mb-1 text-red-300">Rahul Sharma</h1>
+                    <h1 class="text-yellow-500 mb-1">★★★★★</h1>
+                    <p>The entire buying experience was <br> smooth and professional. Highly <br> recommended.</p>
+                </div>
+            </div>
+
+
+            <div class="">
+
+                <img class="rounded-full" aria-hidden="true" class="fig-n9qayz" width="48" height="48" loading="lazy"
+                    alt="headshot of Francisco"
+                    srcset="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.5 24w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.75 36w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format 48w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=1.5 72w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=2 96w"
+                    src="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;h=48&amp;q=75&amp;fit=max&amp;auto=format">
+                <div class="absolute left-37 top-65 ">
+                    <h1 class="mb-1 text-red-300">Aman Singh</h1>
+                    <h1 class="text-yellow-500 mb-1">★★★★★</h1>
+                    <p>Outstanding collection and premium <br> after-sales support.</p>
+                </div>
+            </div>
+
+            <div class="">
+                <img class="rounded-full" aria-hidden="true" class="fig-n9qayz" width="48" height="48" loading="lazy"
+                    alt="headshot of Francisco"
+                    srcset="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.5 24w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=0.75 36w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format 48w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=1.5 72w, https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;q=75&amp;fit=max&amp;auto=format&amp;dpr=2 96w"
+                    src="https://cdn.sanity.io/images/599r6htc/regionalized/e4a6dd16868d021fe75ff5cdc4e920e422471a2f-876x876.jpg?w=48&amp;h=48&amp;q=75&amp;fit=max&amp;auto=format">
+                <div class="absolute left-37 top-120 ">
+                    <h1 class="mb-1 text-red-300">Ajay Verma</h1>
+                    <h1 class="text-yellow-500 mb-1">★★★★★</h1>
+                    <p>Best luxury showroom with <br> transparent pricing and excellent <br> customer service</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- our gallery -->
+
+    <section class="bg-[#05070D]  pb-10 ">
+
+        <div class=" md:flex hidden items-center justify-center text-center pb-10">
+            <a class="text-4xl font-bold text-red-500 border-b border-b-red-500 mt-10 ">OUR GALLERY</a>
+        </div>
+        <div class=" md:flex hidden  h-screen bg-[url('/assets/car5.png')] bg-cover bg-center pt-50"></div>
+    </section>
+
+
+    <section class=" bg-[#05070D]  pb-10 md:hidden">
+
+        <div class="text-center pb-10">
+            <a class="text-4xl font-bold text-red-500 border-b border-b-red-500 mt-10 ">OUR GALLERY</a>
+        </div>
+        <div class="h-screen bg-[url('/assets/car6.png')] bg-cover bg-center pt-50 "></div>
+    </section>
+
+
+
+    <!-- login  -->
+
+
+
+    <section>
+
+
+
+
+        <div id="container" class="bg-[#05070D] h-screen flex">
+            <div id="login-section" class="h-full md:w-[40%] flex flex-col items-center justify-center p-12 ">
+
+                <h1 class="text-5xl font-bold text-white my-2 opacity-75"> <span class="text-red-500">W</span>elcome to
+                    Elite Motors</h1>
+                <p class=" text-1xl font-semibold text-white my-2 opacity-75">Access your premium automobile showroom
+                    and explore luxury cars.</p>
+
+                <form class="mt-6 ">
+                    <label class="my-2 font-semibold text-gray-400 " for="Email">Email address</label>
+                    <input class="p-2 w-full bg-gray-800 text-white rounded-md my-2" type="email"
+                        placeholder="example@gmail.com">
+                    <label class="my-2 font-semibold text-gray-400 " for="passowrd">password</label>
+                    <input class="p-2 w-full bg-gray-800 text-white rounded-md border-gray-600 my-2 " type="password"
+                        placeholder="Enter your password">
+
+                    <div class="flex items-center justify-between mt-4">
+                        <span class="flex items-center justify-start">
+                            <input class="w-[30px]" type="checkbox">
+                            <p class="text-gray-400">Remember me</p>
+                        </span>
+                        <a class="text-[#E8706A]" href="#">Forgot password?</a>
+                    </div>
+
+                    <button
+                        class="w-full rounded-md my-5 cursor-pointer hover:bg-gray-900 text-white font-bold bg-[#E8706A] p-2">Sign
+                        in </button>
+
+                </form>
+            </div>
+            <div id="image-section"
+                class=" h-screen  bg-[url('/assets/car8.png')] bg-cover bg-center  hidden  md:flex h-full w-[60%] items-center justify-center">
+
+                <h1 class="text-5xl font-bold text-red-500 opacity-75 pb-95">DRIVE BEYOND LIMITS <span
+                        class="text-xl text-white"> <br> Where Performance Meets Perfection.</h1></span>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- footer -->
+
+    <section  class="bg-[#0B1120]">
+
+        <div class="grid   grid-cols-1 md:grid-cols-4 gap-4 pt-10 px-10 pb-10">
+
+            <div >
+                <h1 class="text-white text-3xl font-bold mb-2">AUTO <span class="text-red-500">MAX</span></h1>
+                <p class="text-white text-sm font-semibold">Experience luxury, performance and trust <br> under one roof. Your destination for <br> premium automobiles.</p>
+              </div>
+
+
+
+              <div class="text-white" >
+                <h1 class="text-red-500 text-xl font-bold uppercase">Quick Links</h1>
+                <p class="my-1 text-1xl font-semibold" >Home</p>
+                <p class="my-1 text-1xl font-semibold" >Inventory</p>
+                <p class="my-1 text-1xl font-semibold" >Services</p>
+                <p class="my-1 text-1xl font-semibold" >Gallery</p>
+                <p class="my-1 text-1xl font-semibold" >Contact</p>
+                <p class="my-1 text-1xl font-semibold" >Support</p>
+                <p class="my-1 text-1xl font-semibold" >Testimonials</p>
+                <p class="my-1 text-1xl font-semibold" >Contact Us</p>
+              </div>
+
+
+              <div class="text-white" >
+                <h1 class="text-red-500 text-xl uppercase font-bold">Our Services</h1>
+                <p class="my-1 text-1xl font-semibold" >Luxury Car Sales</p>
+                <p class="my-1 text-1xl font-semibold" >Test Drive Booking</p>
+                <p class="my-1 text-1xl font-semibold" >Car Finance</p>
+                <p class="my-1 text-1xl font-semibold" >Vehicle Insurance</p>
+                <p class="my-1 text-1xl font-semibold" >Car Exchange</p>
+                <p class="my-1 text-1xl font-semibold" >Service Center</p>
+                <p class="my-1 text-1xl font-semibold" >Extended Warranty</p>
+                <p class="my-1 text-1xl font-semibold" >Roadside Assistance</p>
+              </div>
+
+
+
+              <div class="text-white" >
+                <h1 class="text-red-500 text-xl font-bold uppercase">Contact Information</h1>
+                <h1 class="text-xl font-semibold my-2">📍 Visit Us</h1>
+                <p class="font-semibold" >AutoMax Premium Showroom
+                    New Delhi, India</p>
+                <h1 class="text-xl font-semibold my-2" >📞 Call Us</h1>
+                <p class="font-semibold" >+91 98765 43210</p>
+                <h1 class="text-xl font-semibold my-2" >✉ Email</h1>
+                <p class="font-semibold" > info@automax.com</p>
+                <h1 class="text-xl font-semibold my-2" >🕒 Working Hours</h1>
+                <p class="font-semibold" >Monday – Saturday : 9:00 AM – 8:00 PM</p>
+                <p class="font-semibold" >Sunday : 10:00 AM – 6:00 PM</p>
+              </div>
+        </div>
+
+
+        <div class="text-center text-white pb-10">
+            <h1 class="mb-2">© 2026 AutoMax. All Rights Reserved.</h1>
+            <h1>Designed & Developed with ❤️ for Luxury Automobile Experience.</h1>
+        </div>
+
+    </section>
+
+
+    <script src="https://kit.fontawesome.com/ec765b60f2.js" crossorigin="anonymous">
+    </script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
+</body>
+
+</html>
